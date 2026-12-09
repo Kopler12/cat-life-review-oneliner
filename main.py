@@ -7,6 +7,7 @@ Writes the cat's one-line review of its human's life choices to
 
 import os
 
+# The cat isn't being mean — it's just the only one in the house brave enough to say it out loud.
 ENTRY = (
     "He quit a good job to 'find himself' and found me instead \u2014 "
     "asleep on his laptop, judging his life choices from a laundry "
